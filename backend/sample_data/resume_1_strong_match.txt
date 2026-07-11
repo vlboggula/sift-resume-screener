@@ -1,0 +1,27 @@
+Ananya Rao
+ananya.rao@email.com | +91-9876543210
+
+Summary
+Backend Software Engineer with 4 years of experience building scalable
+REST APIs and microservices using Python and Flask. Strong background in
+relational databases and cloud infrastructure.
+
+Skills
+Python, SQL, Flask, Django, PostgreSQL, Redis, Docker, Kubernetes,
+AWS, Git, CI/CD, Agile, Scrum, REST API, GraphQL, Communication,
+Problem Solving
+
+Experience
+Backend Engineer, FinServe Technologies (2022 - Present)
+- Designed and built REST APIs serving 2M+ requests/day using Flask
+- Migrated legacy services to Docker and Kubernetes on AWS
+- Optimized PostgreSQL queries, reducing latency by 40%
+- Set up CI/CD pipelines with GitHub Actions
+
+Software Engineer, DataWorks Inc. (2020 - 2022)
+- Built internal tooling in Python and SQL
+- Implemented Redis caching layer for high-traffic endpoints
+- Worked in Agile/Scrum teams, participating in sprint planning
+
+Education
+Bachelor's Degree in Computer Science, Anna University (2020)

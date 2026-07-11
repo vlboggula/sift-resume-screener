@@ -1,0 +1,24 @@
+Rahul Mehta
+rahul.mehta@email.com | +91-9123456780
+
+Summary
+Frontend-focused Software Developer with 2 years of experience, recently
+expanding into backend development. Comfortable with Python scripting
+and basic API work.
+
+Skills
+JavaScript, React, HTML, CSS, Python, Git, SQL, Communication,
+Time Management
+
+Experience
+Frontend Developer, WebCraft Solutions (2023 - Present)
+- Built responsive UIs using React and Tailwind CSS
+- Collaborated with backend team on REST API integration
+- Wrote small Python scripts for data cleanup tasks
+
+Junior Developer, PixelWorks (2022 - 2023)
+- Assisted in maintaining internal dashboards
+- Used Git for version control and participated in code reviews
+
+Education
+Bachelor's Degree in Information Technology, Pune University (2022)
